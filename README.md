@@ -32,18 +32,18 @@ cd gitflow-workshop-app
 - Run the following command:
 
      ```bash
-     python -m venv venv
+     python3 -m venv .venv
      ```
 
 - Activate the virtual environment:
-  - **Linux/macOS**: `source venv/bin/activate`
-  - **Windows**: `venv\Scripts\activate`
+  - **Linux/macOS**: `source .venv/bin/activate`
+  - **Windows**: `.\.venv\Scripts\activate`
 
 #### 4. **Select the Interpreter in VS Code**
 
 - Press `Ctrl+Shift+P` to open the command palette
 - Search for and select `Python: Select Interpreter`
-- Choose the interpreter from the `venv` folder (usually shows as `./venv/bin/python`)
+- Choose the interpreter from the `venv` folder (usually shows as `./.venv/bin/python`)
 
 #### 5. **Install Dependencies (if any)**
 
@@ -60,7 +60,7 @@ cd gitflow-workshop-app
 - Run the app directly in the terminal:
 
      ```bash
-     python calculator.py
+     python src/calculator.py
      ```
 
 - Or use VS Code's run button (top-right play icon) if a launch configuration is set up
