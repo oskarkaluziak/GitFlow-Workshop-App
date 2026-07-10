@@ -19,6 +19,10 @@ def add(a, b):
     return a + b
 
 
+def multiply(a, b):
+
+    return a * b
+
 def main():
     """Main entry point for the calculator application."""
     print("Welcome to the Simple Calculator!")
@@ -31,9 +35,10 @@ def main():
         
         # Perform addition
         result = add(num1, num2)
-        
+        result2 = multiply(num1, num2)
         print("-" * 40)
         print(f"{num1} + {num2} = {result}")
+        print(f"{num1} * {num2} = {result2}")
         
     except ValueError:
         print("Error: Please enter valid integers.")
